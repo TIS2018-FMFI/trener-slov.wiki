@@ -19,10 +19,10 @@
 ### Priebeh stretnutia:
 
 ### Práca na projekte za posledný týždeň:
-* Ján Zdarilek - práca na katalógu požiadaviek,  oprava chýb. 
-* Klaudia Turčeková -  práca na katalógu požiadaviek (úprava katalógu) 
-* Jakub Soviš -  práca na katalógu požiadaviek,  príprava implementácie
-* Lukáš Slaninka -  práca na katalógu požiadaviek,  spísanie modulov a technológii. 
+* * Ján Zdarilek - práca na katalógu požiadaviek,  oprava chýb. 
+* * Klaudia Turčeková -  práca na katalógu požiadaviek (úprava katalógu) 
+* * Jakub Soviš -  práca na katalógu požiadaviek,  príprava implementácie
+* * Lukáš Slaninka -  práca na katalógu požiadaviek,  spísanie modulov a technológii. 
 
 
 * Začiatok spoločnej práce na Návrhu

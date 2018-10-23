@@ -31,7 +31,8 @@
 * Skúšanie prácu s moqups
 
 ### Plán práce na najbližší týždeň na projekte:
-* Dopisovanie katalógu požiadaviek
-* Práca s moqups
-* Práca na Návrhu
+* moqupy, testovanie java fx, scenebuilder - Jakub Soviš
+* dokončenie špecifikácie - Klaudia
+* testovanie java fx, scenebuilder - Lukáš Slaninka
+* úprava zápisnice, UML diagramy - Ján Zdarilek
 

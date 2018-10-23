@@ -32,7 +32,7 @@
 
 ### Plán práce na najbližší týždeň na projekte:
 * moqupy, testovanie java fx, scenebuilder - Jakub Soviš
-* dokončenie špecifikácie - Klaudia
+* dokončenie špecifikácie - Klaudia Turčeková
 * testovanie java fx, scenebuilder - Lukáš Slaninka
 * úprava zápisnice, UML diagramy - Ján Zdarilek
 

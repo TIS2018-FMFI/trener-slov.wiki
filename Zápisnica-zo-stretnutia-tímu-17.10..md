@@ -31,8 +31,8 @@
 * Skúšanie prácu s moqups
 
 ### Plán práce na najbližší týždeň na projekte:
-* moqupy, testovanie java fx, scenebuilder - Jakub Soviš
+* moqupy, testovanie javafx scenebuilder - Jakub Soviš
 * dokončenie špecifikácie - Klaudia Turčeková
-* testovanie java fx, scenebuilder, návrh dátoveho modelu perzistentných údajov - Lukáš Slaninka
+* testovanie javafx scenebuilder, návrh dátoveho modelu perzistentných údajov - Lukáš Slaninka
 * úprava zápisnice, UML diagramy - Ján Zdarilek
 

@@ -32,7 +32,7 @@
 
 ### Plán práce na najbližší týždeň na projekte:
 * moqupy, testovanie javafx scenebuilder - Jakub Soviš
-* dokončenie špecifikácie - Klaudia Turčeková
+* dokončenie katalógu požiadaviek - Klaudia Turčeková
 * testovanie javafx scenebuilder, návrh dátoveho modelu perzistentných údajov - Lukáš Slaninka
 * úprava zápisnice, UML diagramy - Ján Zdarilek
 

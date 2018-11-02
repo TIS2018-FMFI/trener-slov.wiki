@@ -3,6 +3,7 @@
 * Budú sa tu nachádzať aj zápisnice zo stretnutí pri riešení projektu.
 * [[Zápisnica zo stretnutia tímu 10.10.]]
 * [[Zápisnica zo stretnutia tímu 17.10.]]
+* [[Zápisnica zo stretnutia tímu 24.10.]]
 
 -------------------------------------------------------------------------
 ## TIS 2018 SZTS Team

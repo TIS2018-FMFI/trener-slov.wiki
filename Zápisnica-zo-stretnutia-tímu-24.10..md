@@ -23,7 +23,7 @@
 * Jakub Soviš -  moqupy, testovanie javafx scenebuilder
 * Lukáš Slaninka -  testovanie javafx scenebuilder, návrh dátoveho modelu perzistentných údajov 
 
-
+---------------------------------------------------------------------------------------------------
 * spoločná práca na Návrhu
 * Riešenie zvukových nahrávok v systéme (bude môcť obsahovať mp3 a wau) 
 * Riešenie obrázkov v systéme.

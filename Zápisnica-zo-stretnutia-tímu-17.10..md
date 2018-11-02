@@ -24,7 +24,7 @@
 * Jakub Soviš -  práca na katalógu požiadaviek,  príprava implementácie
 * Lukáš Slaninka -  práca na katalógu požiadaviek,  spísanie modulov a technológii. 
 
-
+----------------------------------------------------------------------------------
 * Začiatok spoločnej práce na Návrhu
 * Riešenie zvukových nahrávok v systéme (bude môcť obsahovať mp3 a wau) 
 * Príprava dokumentu Návrhu aplikácie

@@ -1,4 +1,4 @@
-# Dátum 1. stretnutia: 24.10.2018
+# Dátum stretnutia: 24.10.2018
 
 ## Zoznam prítomných študentov na stretnutí:
 

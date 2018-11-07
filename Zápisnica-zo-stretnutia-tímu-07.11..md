@@ -30,10 +30,9 @@
 * Kontrola state diagramu
 * rozobratie a dohodnutie sa na miernej zmene v moquapoch
 * riešenie zmeny xml(ukladanie skupín v lekciách)
-* 
 
 ### Plán práce na najbližší týždeň na projekte:
-* úprava moquapov - Jakub Soviš
-*  - Klaudia Turčeková
-* úprava xml - Lukáš Slaninka
-*  - Ján Zdarilek
+* zjednodušenie moquapov(editácia), testovanie jaxb na reálnych dátach - Jakub Soviš
+* popis state diagramu, zmena component diagramu - Klaudia Turčeková
+* úprava perzistentných dát, zmena xml(aktívne/neaktívne), práca na class diagrame - Lukáš Slaninka
+* úprava a práca na state diagrame + popis, zápisnica - Ján Zdarilek

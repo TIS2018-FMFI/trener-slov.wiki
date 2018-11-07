@@ -20,7 +20,7 @@
 ### Práca na projekte za posledný týždeň:
 * Ján Zdarilek - úprava zápisnice, state uml diagram 
 * Klaudia Turčeková -  podrobná špecifikácia vonkajších interfejsov, Uml component diagram
-* Jakub Soviš -  moqupy+popis, testovanie javafx,preštudovať Jaxb
+* Jakub Soviš -  moqupy+popis, testovanie javafx,preštudovanie Jaxb
 * Lukáš Slaninka -  hľadanie xml knižnice, práca na dátovom modeli perzistentných údajov, class uml diagram
 
 ---------------------------------------------------------------------------------------------------
@@ -28,10 +28,12 @@
 * Riešenie class diagramu
 * Riešenie obmedzení na obrázky a zvuk
 * Kontrola state diagramu
+* rozobratie a dohodnutie sa na miernej zmene v moquapoch
+* riešenie zmeny xml(ukladanie skupín v lekciách)
 * 
 
 ### Plán práce na najbližší týždeň na projekte:
-*  - Jakub Soviš
+* úprava moquapov - Jakub Soviš
 *  - Klaudia Turčeková
-*  - Lukáš Slaninka
+* úprava xml - Lukáš Slaninka
 *  - Ján Zdarilek

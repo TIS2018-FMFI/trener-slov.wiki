@@ -5,6 +5,7 @@
 * [[Zápisnica zo stretnutia tímu 17.10.]]
 * [[Zápisnica zo stretnutia tímu 24.10.]]
 * [[Zápisnica zo stretnutia tímu 07.11.]]
+* [[Zápisnica zo stretnutia tímu 14.11.]]
 
 -------------------------------------------------------------------------
 ## TIS 2018 SZTS Team

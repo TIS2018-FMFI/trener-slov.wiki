@@ -11,14 +11,21 @@
 * Lukáš Slaninka
 
 ### Plán stretnutia:
-
+* kontrola diagramov
+* kontrola moquapov
+* 
 ### Priebeh stretnutia:
+* kontrolovanie state diagram 
+* kontrolovanie class diagramu a práca na ňom
+* kontrolovanie moquapov
+* plánovanie implementácie
+* 
 
 ### Práca na projekte za posledný týždeň:
-* Ján Zdarilek - 
-* Klaudia Turčeková -  
-* Jakub Soviš -  
-* Lukáš Slaninka -  
+* Ján Zdarilek - práca na state diagrame, zápisnica
+* Klaudia Turčeková - zmena component diagramu, práca na návrhu
+* Jakub Soviš - zjednodušenie moquapov(editácia), testovanie jaxb na reálnych dátach
+* Lukáš Slaninka - úprava perzistentných dát, zmena xml, práca na class diagrame
 
 ---------------------------------------------------------------------------------------------------
 

@@ -34,4 +34,10 @@
 * datacontroller - Jakub Soviš
 * práca na módoch - Klaudia Turčeková
 * Gui - Lukáš Slaninka
-* import/export - Ján Zdarilek
+* import/export, soundmanager - Ján Zdarilek
+
+### Plán práce na najbližší týždeň na projekte:
+* práca na class diagrame, práca na perzistentných dátach - Lukáš Slaninka
+* vytvorenie kostry projektu, zadefinovanie tried a metód - Jakub Soviš
+* dokončenie návrhu - Klaudia Turčeková
+* kontrola diagramov a návrhu - Ján Zdarilek

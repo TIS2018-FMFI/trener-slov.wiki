@@ -30,8 +30,8 @@
 ---------------------------------------------------------------------------------------------------
 
 
-### Plán práce na najbližší týždeň na projekte:
-*  - Jakub Soviš
-*  - Klaudia Turčeková
-*  - Lukáš Slaninka
-*  - Ján Zdarilek
+### Plán práce na implementácii:
+* datacontroller - Jakub Soviš
+* práca na módoch - Klaudia Turčeková
+* Gui - Lukáš Slaninka
+* import/export - Ján Zdarilek

@@ -29,7 +29,7 @@
 ---------------------------------------------------------------------------------------------------
 
 ### Plán práce na najbližší týždeň na projekte:
-* Gui - implementácia - Lukáš Slaninka
+* Gui - Lukáš Slaninka
 * datacontroller- Jakub Soviš
 * práca na módoch - Klaudia Turčeková
 * import/export, soundmanager, úprava state diagramu - Ján Zdarilek

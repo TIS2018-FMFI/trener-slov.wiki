@@ -15,7 +15,8 @@
 * vysvetlenie si git-hubu
 
 ### Priebeh stretnutia:
-* 
+* vysvetlovanie gitu
+* riešenie implementácie
 
 
 ### Práca na projekte za posledný týždeň:

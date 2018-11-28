@@ -12,6 +12,7 @@
 
 ### Plán stretnutia:
 * diskusia a riešenie implementácie
+* vysvetlenie si git-hubu
 
 ### Priebeh stretnutia:
 * 

@@ -12,7 +12,6 @@
 
 ### Plán stretnutia:
 * diskusia a riešenie implementácie
-* riešenie problémov.
 
 ### Priebeh stretnutia:
 * 
